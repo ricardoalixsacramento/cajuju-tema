@@ -27,7 +27,7 @@
      "type": "value",
      "settings": {
       "icon": "return",
-      "title": "Trocas em 30 dias",
+      "title": "Trocas em 14 dias",
       "text": "Trocas de tamanho grátis."
      }
     },
@@ -135,7 +135,7 @@
      "type": "perk",
      "settings": {
       "icon": "return",
-      "text": "Trocas de tamanho em 30 dias"
+      "text": "Trocas de tamanho em 14 dias"
      }
     }
    },
